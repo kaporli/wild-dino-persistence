@@ -1,0 +1,13 @@
+.deps/
+out/
+.vs/
+*.dll
+*.pdb
+*.log
+*.ark*
+*.zip
+*.obj
+*.lib
+*.exp
+.env
+__pycache__/

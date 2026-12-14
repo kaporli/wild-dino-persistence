@@ -1,0 +1,13 @@
+seconds,manual_extension,origin,lost_in_split,lost_with_plugin,animals
+3500,0,inside,0,0,200
+3500,0,outside,0,0,88
+3500,0,unknown,0,0,29
+3500,0,unknown,1,0,4
+3700,0,inside,0,0,199
+3700,0,outside,0,0,1
+3700,0,outside,1,0,99
+3700,0,unknown,0,0,27
+3700,0,unknown,1,0,1
+3700,1,inside,0,0,192
+3700,1,outside,0,0,97
+3700,1,unknown,0,0,25
